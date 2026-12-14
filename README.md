@@ -40,7 +40,7 @@ Hi! I'm **Yaff**, an **Elementary Education graduate** from Indonesia who starte
 
 <div align="center">
 
-<img src="assets/cid-purple.gif" alt="Shadow" width="520" />
+<img src="assets/cid-framed.gif" alt="Shadow — I am Atomic" width="560" />
 
 </div>
 
