@@ -29,8 +29,6 @@
 
 ## 🌙 About Me
 
-<img align="right" src="assets/cid-purple.gif" alt="Shadow" width="340" />
-
 Hi! I'm **Yaff**, an **Elementary Education graduate** from Indonesia who started out in teaching and writing, and is now diving into technology one step at a time.
 
 - 🎓 &nbsp;Elementary Education (PGSD) graduate — my foundation is teaching and understanding how people learn
@@ -39,6 +37,12 @@ Hi! I'm **Yaff**, an **Elementary Education graduate** from Indonesia who starte
 - 🤖 &nbsp;Interested in how AI can support education and productivity
 - 🎯 &nbsp;My goal: combining teaching, writing, and technology to build better learning media
 - 💬 &nbsp;Ask me about elementary education, writing, or learning IT from scratch
+
+<div align="center">
+
+<img src="assets/cid-purple.gif" alt="Shadow" width="520" />
+
+</div>
 
 ## 🛠️ Tech Stack & Tools
 
