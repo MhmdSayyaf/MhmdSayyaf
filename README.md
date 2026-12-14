@@ -1,7 +1,7 @@
 <!-- Header -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1A1B27,100:7AA2F7&height=220&section=header&text=Hi%2C%20I'm%20Yaff&fontSize=44&fontColor=ffffff&fontFamily=Press%20Start%202P&animation=fadeIn&fontAlignY=38&desc=Educator%20%7C%20Content%20Writer%20%7C%20Aspiring%20Developer&descAlignY=58&descSize=18" alt="Hi, I'm Yaff" width="100%" />
+<img src="assets/pixel-space-banner.gif" alt="Hi, I'm Yaff — pixel space banner" width="100%" />
 
 <a href="https://github.com/MhmdSayyaf">
   <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=15&pause=1000&color=7AA2F7&center=true&vCenter=true&width=700&lines=Elementary+Education+Graduate;Educator+%26+Content+Writer;Learning+Web+Development;Building+things+step+by+step" alt="Typing SVG" />
@@ -9,7 +9,6 @@
 
 <br/>
 
-<img src="assets/pixel-waves.gif" alt="Pixel waves" width="800" />
 
 <br/><br/>
 
