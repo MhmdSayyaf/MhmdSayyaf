@@ -1,15 +1,15 @@
 <!-- Header -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1A1B27,100:7AA2F7&height=220&section=header&text=Hi%2C%20I'm%20Yaff&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Educator%20%7C%20Content%20Writer%20%7C%20Aspiring%20Developer&descAlignY=58&descSize=18" alt="Hi, I'm Yaff" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1A1B27,100:7AA2F7&height=220&section=header&text=Hi%2C%20I'm%20Yaff&fontSize=64&fontColor=ffffff&fontFamily=Poppins&animation=fadeIn&fontAlignY=38&desc=Educator%20%7C%20Content%20Writer%20%7C%20Aspiring%20Developer&descAlignY=58&descSize=18" alt="Hi, I'm Yaff" width="100%" />
 
 <a href="https://github.com/MhmdSayyaf">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=7AA2F7&center=true&vCenter=true&width=700&lines=Elementary+Education+Graduate;Educator+%26+Content+Writer;Learning+Web+Development;Building+things+step+by+step" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&pause=1000&color=7AA2F7&center=true&vCenter=true&width=700&lines=Elementary+Education+Graduate;Educator+%26+Content+Writer;Learning+Web+Development;Building+things+step+by+step" alt="Typing SVG" />
 </a>
 
 <br/>
 
-<img src="assets/anime-coding.gif" alt="Anime coding" width="640" />
+<img src="assets/abstract-waves.gif" alt="Abstract waves" width="800" />
 
 <br/><br/>
 
