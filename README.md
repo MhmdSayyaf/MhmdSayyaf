@@ -29,7 +29,7 @@
 
 ## 🌙 About Me
 
-<img align="right" src="assets/anime-happy.gif" alt="Anime character" width="300" />
+<img align="right" src="assets/cid-purple.gif" alt="Shadow" width="340" />
 
 Hi! I'm **Yaff**, an **Elementary Education graduate** from Indonesia who started out in teaching and writing, and is now diving into technology one step at a time.
 
