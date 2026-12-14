@@ -68,6 +68,39 @@ Hi! I'm **Zoe**, an **Elementary Education graduate** from Indonesia who started
 
 </div>
 
+## 🐍 Contribution Snake
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/MhmdSayyaf/MhmdSayyaf/output/github-snake-dark.svg" alt="Contribution snake animation" />
+
+</div>
+
+## 📌 Featured Projects
+
+<div align="center">
+
+<a href="https://github.com/MhmdSayyaf/portfolio">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=MhmdSayyaf&repo=portfolio&theme=tokyonight&hide_border=true" alt="Portfolio repo" />
+</a>
+<a href="https://github.com/MhmdSayyaf/learning-web-development">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=MhmdSayyaf&repo=learning-web-development&theme=tokyonight&hide_border=true" alt="Learning web development repo" />
+</a>
+
+</div>
+
+## 🎧 Currently Listening
+
+<div align="center">
+
+<a href="https://open.spotify.com">
+  <img src="https://img.shields.io/badge/Spotify-1DB954?style=for-the-badge&logo=spotify&logoColor=white" alt="Spotify" />
+</a>
+
+*Emotional pop ballads on repeat — Sia, Lewis Capaldi, Dean Lewis, Passenger, Halsey.*
+
+</div>
+
 ## 🚀 Currently
 
 - 📚 &nbsp;Deepening my HTML, CSS, and JavaScript foundations
