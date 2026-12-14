@@ -4,7 +4,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1A1B27,100:7AA2F7&height=220&section=header&text=Hi%2C%20I'm%20Zoe&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Educator%20%7C%20Content%20Writer%20%7C%20Aspiring%20Developer&descAlignY=58&descSize=18" alt="Hi, I'm Zoe" width="100%" />
 
 <a href="https://github.com/Zouliouz">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=7AA2F7&center=true&vCenter=true&width=700&lines=S1+PGSD+Fresh+Graduate;Educator+%26+Content+Writer;Learning+Web+Development;Building+things+step+by+step" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=7AA2F7&center=true&vCenter=true&width=700&lines=Elementary+Education+Graduate;Educator+%26+Content+Writer;Learning+Web+Development;Building+things+step+by+step" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -23,14 +23,14 @@
 
 ## 🌙 About Me
 
-Halo! Saya **Zoe**, lulusan **S1 PGSD** dari Indonesia yang berawal dari dunia pendidikan dan penulisan, dan sekarang sedang menekuni dunia teknologi satu langkah demi satu langkah.
+Hi! I'm **Zoe**, an **Elementary Education graduate** from Indonesia who started out in teaching and writing, and is now diving into technology one step at a time.
 
-- 🎓 &nbsp;Lulusan S1 PGSD — fondasi saya adalah mengajar dan memahami cara orang belajar
-- ✍️ &nbsp;Menulis konten pendidikan dan artikel berbahasa Indonesia
-- 🌱 &nbsp;Sedang belajar **Web Development** — HTML, CSS, dan JavaScript
-- 🤖 &nbsp;Tertarik pada pemanfaatan AI untuk pendidikan dan produktivitas
-- 🎯 &nbsp;Tujuan saya: menggabungkan keahlian mengajar, menulis, dan teknologi untuk membuat media belajar yang lebih baik
-- 💬 &nbsp;Tanya saya tentang pendidikan dasar, penulisan, atau perjalanan belajar IT dari nol
+- 🎓 &nbsp;Elementary Education (PGSD) graduate — my foundation is teaching and understanding how people learn
+- ✍️ &nbsp;I write educational content and articles in Indonesian
+- 🌱 &nbsp;Currently learning **Web Development** — HTML, CSS, and JavaScript
+- 🤖 &nbsp;Interested in how AI can support education and productivity
+- 🎯 &nbsp;My goal: combining teaching, writing, and technology to build better learning media
+- 💬 &nbsp;Ask me about elementary education, writing, or learning IT from scratch
 
 ## 🛠️ Tech Stack & Tools
 
@@ -61,15 +61,15 @@ Halo! Saya **Zoe**, lulusan **S1 PGSD** dari Indonesia yang berawal dari dunia p
 
 ## 🚀 Currently
 
-- 📚 &nbsp;Memperdalam fondasi HTML, CSS, dan JavaScript
-- 🧩 &nbsp;Membangun proyek-proyek kecil untuk portofolio
-- ✒️ &nbsp;Terus menulis dan mengajar sambil belajar teknologi
+- 📚 &nbsp;Deepening my HTML, CSS, and JavaScript foundations
+- 🧩 &nbsp;Building small projects for my portfolio
+- ✒️ &nbsp;Still writing and teaching while learning technology
 
 ---
 
 <div align="center">
 
-*"Belajar tidak mengenal kata terlambat — yang penting mulai, lalu konsisten."*
+*"It's never too late to learn — what matters is starting, then staying consistent."*
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7AA2F7,50:1A1B27,100:0D1117&height=120&section=footer" alt="Footer" width="100%" />
 
