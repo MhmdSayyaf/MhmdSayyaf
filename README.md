@@ -3,7 +3,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1A1B27,100:7AA2F7&height=220&section=header&text=Hi%2C%20I'm%20Zoe&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Educator%20%7C%20Content%20Writer%20%7C%20Aspiring%20Developer&descAlignY=58&descSize=18" alt="Hi, I'm Zoe" width="100%" />
 
-<a href="https://github.com/Zouliouz">
+<a href="https://github.com/MhmdSayyaf">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=7AA2F7&center=true&vCenter=true&width=700&lines=Elementary+Education+Graduate;Educator+%26+Content+Writer;Learning+Web+Development;Building+things+step+by+step" alt="Typing SVG" />
 </a>
 
@@ -12,10 +12,10 @@
 <a href="https://instagram.com/zouliouz">
   <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
 </a>
-<a href="https://github.com/Zouliouz">
+<a href="https://github.com/MhmdSayyaf">
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </a>
-<img src="https://komarev.com/ghpvc/?username=Zouliouz&label=Profile%20views&color=7AA2F7&style=for-the-badge" alt="Profile views" />
+<img src="https://komarev.com/ghpvc/?username=MhmdSayyaf&label=Profile%20views&color=7AA2F7&style=for-the-badge" alt="Profile views" />
 
 </div>
 
@@ -50,12 +50,12 @@ Hi! I'm **Zoe**, an **Elementary Education graduate** from Indonesia who started
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Zouliouz&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" height="165" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Zouliouz&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Top Languages" height="165" />
+<img src="https://github-readme-stats.vercel.app/api?username=MhmdSayyaf&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" height="165" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MhmdSayyaf&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Top Languages" height="165" />
 
 <br/>
 
-<img src="https://streak-stats.demolab.com/?user=Zouliouz&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+<img src="https://streak-stats.demolab.com/?user=MhmdSayyaf&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 
 </div>
 
