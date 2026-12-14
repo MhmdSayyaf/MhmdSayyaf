@@ -1,7 +1,7 @@
 <!-- Header -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1A1B27,100:7AA2F7&height=220&section=header&text=Hi%2C%20I'm%20Zoe&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Educator%20%7C%20Content%20Writer%20%7C%20Aspiring%20Developer&descAlignY=58&descSize=18" alt="Hi, I'm Zoe" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1A1B27,100:7AA2F7&height=220&section=header&text=Hi%2C%20I'm%20Yaff&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Educator%20%7C%20Content%20Writer%20%7C%20Aspiring%20Developer&descAlignY=58&descSize=18" alt="Hi, I'm Yaff" width="100%" />
 
 <a href="https://github.com/MhmdSayyaf">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=7AA2F7&center=true&vCenter=true&width=700&lines=Elementary+Education+Graduate;Educator+%26+Content+Writer;Learning+Web+Development;Building+things+step+by+step" alt="Typing SVG" />
@@ -32,7 +32,7 @@
 
 <img align="right" src="assets/anime-happy.gif" alt="Anime character" width="300" />
 
-Hi! I'm **Zoe**, an **Elementary Education graduate** from Indonesia who started out in teaching and writing, and is now diving into technology one step at a time.
+Hi! I'm **Yaff**, an **Elementary Education graduate** from Indonesia who started out in teaching and writing, and is now diving into technology one step at a time.
 
 - 🎓 &nbsp;Elementary Education (PGSD) graduate — my foundation is teaching and understanding how people learn
 - ✍️ &nbsp;I write educational content and articles in Indonesian
