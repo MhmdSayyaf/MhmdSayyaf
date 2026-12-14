@@ -9,7 +9,7 @@
 
 <br/>
 
-<img src="assets/abstract-waves.gif" alt="Abstract waves" width="800" />
+<img src="assets/pixel-waves.gif" alt="Pixel waves" width="800" />
 
 <br/><br/>
 
