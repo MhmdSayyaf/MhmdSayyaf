@@ -9,8 +9,15 @@
 
 <br/>
 
+<img src="assets/anime-coding.gif" alt="Anime coding" width="640" />
+
+<br/><br/>
+
 <a href="https://instagram.com/zouliouz">
   <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+</a>
+<a href="https://www.linkedin.com/in/muhammad-sayyaf-id/">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
 <a href="https://github.com/MhmdSayyaf">
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
@@ -22,6 +29,8 @@
 ---
 
 ## 🌙 About Me
+
+<img align="right" src="assets/anime-happy.gif" alt="Anime character" width="300" />
 
 Hi! I'm **Zoe**, an **Elementary Education graduate** from Indonesia who started out in teaching and writing, and is now diving into technology one step at a time.
 
