@@ -119,7 +119,7 @@ Hi! I'm **Yaff**, an **Elementary Education graduate** from Indonesia who starte
 
 <div align="center">
 
-<img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight" alt="Daily quote" />
+<img src="assets/quote-card.svg" alt="Daily quote" width="760" />
 
 </div>
 
