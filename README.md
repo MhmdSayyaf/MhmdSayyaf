@@ -31,12 +31,12 @@
 
 Hi! I'm **Yaff**, an **Elementary Education graduate** from Indonesia who started out in teaching and writing, and is now diving into technology one step at a time.
 
-- Elementary Education (PGSD) graduate — my foundation is teaching and understanding how people learn
-- I write educational content and articles in Indonesian
-- Currently learning **Web Development** — HTML, CSS, and JavaScript
-- Interested in how AI can support education and productivity
-- My goal: combining teaching, writing, and technology to build better learning media
-- Ask me about elementary education, writing, or learning IT from scratch
+- 🪐 &nbsp;Elementary Education (PGSD) graduate — my foundation is teaching and understanding how people learn
+- 🌙 &nbsp;I write educational content and articles in Indonesian
+- 🚀 &nbsp;Currently learning **Web Development** — HTML, CSS, and JavaScript
+- 👾 &nbsp;Interested in how AI can support education and productivity
+- ⭐ &nbsp;My goal: combining teaching, writing, and technology to build better learning media
+- 🛸 &nbsp;Ask me about elementary education, writing, or learning IT from scratch
 
 <div align="center">
 
@@ -106,9 +106,9 @@ Hi! I'm **Yaff**, an **Elementary Education graduate** from Indonesia who starte
 
 <img src="assets/headings/currently.png" alt="Currently" height="40" />
 
-- Deepening my HTML, CSS, and JavaScript foundations
-- Building small projects for my portfolio
-- Still writing and teaching while learning technology
+- 🎮 &nbsp;Deepening my HTML, CSS, and JavaScript foundations
+- 🛰️ &nbsp;Building small projects for my portfolio
+- 🌌 &nbsp;Still writing and teaching while learning technology
 
 ---
 
