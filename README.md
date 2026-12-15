@@ -6,6 +6,7 @@
 <a href="https://www.tiktok.com/@zouliouz">
   <img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" />
 </a>
+<img src="https://img.shields.io/badge/Discord-zouliouz-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord: zouliouz" />
 <a href="https://github.com/MhmdSayyaf">
   <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=15&pause=1000&color=7AA2F7&center=true&vCenter=true&width=700&lines=Elementary+Education+Graduate;Educator+%26+Content+Writer;Learning+Web+Development;Building+things+step+by+step" alt="Typing SVG" />
 </a>
