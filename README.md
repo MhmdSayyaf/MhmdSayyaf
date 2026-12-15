@@ -113,9 +113,11 @@ Hi! I'm **Yaff**, an **Elementary Education graduate** from Indonesia who starte
 
 <img src="assets/headings/currently.png" alt="Currently" height="40" />
 
-- 🎮 &nbsp;Deepening my HTML, CSS, and JavaScript foundations
-- 🛰️ &nbsp;Building small projects for my portfolio
-- 🌌 &nbsp;Still writing and teaching while learning technology
+<div align="center">
+
+<img src="assets/quest-card.svg" alt="Current quests" width="760" />
+
+</div>
 
 <div align="center">
 
@@ -129,6 +131,8 @@ Hi! I'm **Yaff**, an **Elementary Education graduate** from Indonesia who starte
 
 *"It's never too late to learn — what matters is starting, then staying consistent."*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7AA2F7,50:1A1B27,100:0D1117&height=120&section=footer" alt="Footer" width="100%" />
+<a href="#top"><img src="https://img.shields.io/badge/%E2%86%91%20BACK%20TO%20TOP-1A1B27?style=for-the-badge" alt="Back to top" /></a>
+
+<img src="assets/pixel-footer.gif" alt="Pixel space footer" width="100%" />
 
 </div>
