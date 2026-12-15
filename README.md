@@ -27,16 +27,16 @@
 
 ---
 
-## 🌙 About Me
+<img src="assets/headings/about-me.png" alt="About Me" height="40" />
 
 Hi! I'm **Yaff**, an **Elementary Education graduate** from Indonesia who started out in teaching and writing, and is now diving into technology one step at a time.
 
-- 🎓 &nbsp;Elementary Education (PGSD) graduate — my foundation is teaching and understanding how people learn
-- ✍️ &nbsp;I write educational content and articles in Indonesian
-- 🌱 &nbsp;Currently learning **Web Development** — HTML, CSS, and JavaScript
-- 🤖 &nbsp;Interested in how AI can support education and productivity
-- 🎯 &nbsp;My goal: combining teaching, writing, and technology to build better learning media
-- 💬 &nbsp;Ask me about elementary education, writing, or learning IT from scratch
+- Elementary Education (PGSD) graduate — my foundation is teaching and understanding how people learn
+- I write educational content and articles in Indonesian
+- Currently learning **Web Development** — HTML, CSS, and JavaScript
+- Interested in how AI can support education and productivity
+- My goal: combining teaching, writing, and technology to build better learning media
+- Ask me about elementary education, writing, or learning IT from scratch
 
 <div align="center">
 
@@ -44,7 +44,7 @@ Hi! I'm **Yaff**, an **Elementary Education graduate** from Indonesia who starte
 
 </div>
 
-## 🛠️ Tech Stack & Tools
+<img src="assets/headings/tech-stack.png" alt="Tech Stack and Tools" height="40" />
 
 <div align="center">
 
@@ -58,7 +58,7 @@ Hi! I'm **Yaff**, an **Elementary Education graduate** from Indonesia who starte
 
 </div>
 
-## 📊 GitHub Stats
+<img src="assets/headings/github-stats.png" alt="GitHub Stats" height="40" />
 
 <div align="center">
 
@@ -71,7 +71,7 @@ Hi! I'm **Yaff**, an **Elementary Education graduate** from Indonesia who starte
 
 </div>
 
-## 🐍 Contribution Snake
+<img src="assets/headings/contribution-snake.png" alt="Contribution Snake" height="40" />
 
 <div align="center">
 
@@ -79,7 +79,7 @@ Hi! I'm **Yaff**, an **Elementary Education graduate** from Indonesia who starte
 
 </div>
 
-## 📌 Featured Projects
+<img src="assets/headings/featured-projects.png" alt="Featured Projects" height="40" />
 
 <div align="center">
 
@@ -92,7 +92,7 @@ Hi! I'm **Yaff**, an **Elementary Education graduate** from Indonesia who starte
 
 </div>
 
-## 🎧 Currently Listening
+<img src="assets/headings/currently-listening.png" alt="Currently Listening" height="40" />
 
 <div align="center">
 
@@ -104,11 +104,11 @@ Hi! I'm **Yaff**, an **Elementary Education graduate** from Indonesia who starte
 
 </div>
 
-## 🚀 Currently
+<img src="assets/headings/currently.png" alt="Currently" height="40" />
 
-- 📚 &nbsp;Deepening my HTML, CSS, and JavaScript foundations
-- 🧩 &nbsp;Building small projects for my portfolio
-- ✒️ &nbsp;Still writing and teaching while learning technology
+- Deepening my HTML, CSS, and JavaScript foundations
+- Building small projects for my portfolio
+- Still writing and teaching while learning technology
 
 ---
 
