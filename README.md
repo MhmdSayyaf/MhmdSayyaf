@@ -78,11 +78,11 @@ Hi! I'm **Yaff**, an **Elementary Education graduate** from Indonesia who starte
 
 </div>
 
-<img src="assets/headings/contribution-snake.png" alt="Contribution Snake" height="40" />
+<img src="assets/headings/contribution-pacman.png" alt="Contribution Pac-Man" height="40" />
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/MhmdSayyaf/MhmdSayyaf/output/github-snake-dark.svg" alt="Contribution snake animation" />
+<img src="https://raw.githubusercontent.com/MhmdSayyaf/MhmdSayyaf/output/pacman-contribution-graph-dark.svg" alt="Pac-Man eating my contributions" />
 
 </div>
 
