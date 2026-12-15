@@ -52,7 +52,7 @@ Hi! I'm **Yaff**, an **Elementary Education graduate** from Indonesia who starte
 <img src="https://skillicons.dev/icons?i=html,css,js,git,github,vscode,figma,ps,ai,ae,unity&theme=dark" alt="Tech stack" /><br/><br/>
 
 <img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white" alt="Canva" />
-<img src="https://img.shields.io/badge/CapCut-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="CapCut" />
+<img src="https://img.shields.io/badge/CapCut-000000?style=for-the-badge" alt="CapCut" />
 <img src="https://img.shields.io/badge/Google%20Docs-4285F4?style=for-the-badge&logo=googledocs&logoColor=white" alt="Google Docs" />
 <img src="https://img.shields.io/badge/Google%20Sheets-34A853?style=for-the-badge&logo=googlesheets&logoColor=white" alt="Google Sheets" />
 <img src="https://img.shields.io/badge/Microsoft%20Office-D83B01?style=for-the-badge&logo=microsoftoffice&logoColor=white" alt="Microsoft Office" />
