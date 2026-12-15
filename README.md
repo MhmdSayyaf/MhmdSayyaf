@@ -61,10 +61,6 @@ Hi! I'm **Yaff**, an **Elementary Education graduate** from Indonesia who starte
 <img src="https://img.shields.io/badge/Google%20Sheets-34A853?style=for-the-badge&logo=googlesheets&logoColor=white" alt="Google Sheets" />
 <img src="https://img.shields.io/badge/Microsoft%20Office-D83B01?style=for-the-badge&logo=microsoftoffice&logoColor=white" alt="Microsoft Office" />
 
-<br/><br/>
-
-<img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white" alt="Canva" />
-<img src="https://img.shields.io/badge/Microsoft%20Office-D83B01?style=for-the-badge&logo=microsoftoffice&logoColor=white" alt="Microsoft Office" />
 <img src="https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white" alt="Markdown" />
 
 </div>
@@ -73,12 +69,12 @@ Hi! I'm **Yaff**, an **Elementary Education graduate** from Indonesia who starte
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=MhmdSayyaf&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" height="165" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MhmdSayyaf&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Top Languages" height="165" />
+<img src="https://github-readme-stats.vercel.app/api?username=MhmdSayyaf&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&bg_color=1A1B27&title_color=BB9AF7&icon_color=7AA2F7&text_color=C0CAF5&ring_color=BB9AF7" alt="GitHub Stats" height="165" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MhmdSayyaf&layout=compact&hide_border=true&langs_count=6&bg_color=1A1B27&title_color=BB9AF7&text_color=C0CAF5" alt="Top Languages" height="165" />
 
 <br/>
 
-<img src="https://streak-stats.demolab.com/?user=MhmdSayyaf&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+<img src="https://streak-stats.demolab.com/?user=MhmdSayyaf&hide_border=true&background=1A1B27&stroke=BB9AF7&ring=BB9AF7&fire=9ECE6A&currStreakLabel=BB9AF7&sideLabels=7AA2F7&dates=C0CAF5&currStreakNum=C0CAF5&sideNums=C0CAF5" alt="GitHub Streak" />
 
 </div>
 
