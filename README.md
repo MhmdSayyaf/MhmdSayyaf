@@ -69,7 +69,7 @@ Hi! I'm **Yaff**, an **Elementary Education graduate** from Indonesia who starte
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=MhmdSayyaf&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&bg_color=1A1B27&title_color=BB9AF7&icon_color=7AA2F7&text_color=C0CAF5&ring_color=BB9AF7" alt="GitHub Stats" height="165" />
+<img src="https://github-readme-stats.vercel.app/api?username=MhmdSayyaf&show_icons=true&hide_border=true&count_private=true&bg_color=1A1B27&title_color=BB9AF7&icon_color=7AA2F7&text_color=C0CAF5&ring_color=BB9AF7" alt="GitHub Stats" height="165" />
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MhmdSayyaf&layout=compact&hide_border=true&langs_count=6&bg_color=1A1B27&title_color=BB9AF7&text_color=C0CAF5" alt="Top Languages" height="165" />
 
 <br/>
