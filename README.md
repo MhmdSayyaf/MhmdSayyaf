@@ -35,6 +35,7 @@ Hi! I'm **Yaff**, an **Elementary Education graduate** from Indonesia who starte
 - 🌙 &nbsp;I write educational content and articles in Indonesian
 - 🚀 &nbsp;Currently learning **Web Development** — HTML, CSS, and JavaScript
 - 👾 &nbsp;Interested in how AI can support education and productivity
+- 🎨 &nbsp;I also design images and logos — visual design is another craft I enjoy
 - ⭐ &nbsp;My goal: combining teaching, writing, and technology to build better learning media
 - 🛸 &nbsp;Ask me about elementary education, writing, or learning IT from scratch
 
@@ -48,7 +49,7 @@ Hi! I'm **Yaff**, an **Elementary Education graduate** from Indonesia who starte
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,git,github,vscode&theme=dark" alt="Tech stack" />
+<img src="https://skillicons.dev/icons?i=html,css,js,git,github,vscode,figma,ps,ai&theme=dark" alt="Tech stack" />
 
 <br/><br/>
 
