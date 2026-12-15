@@ -117,6 +117,12 @@ Hi! I'm **Yaff**, an **Elementary Education graduate** from Indonesia who starte
 - 🛰️ &nbsp;Building small projects for my portfolio
 - 🌌 &nbsp;Still writing and teaching while learning technology
 
+<div align="center">
+
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Daily programming quote" />
+
+</div>
+
 ---
 
 <div align="center">
